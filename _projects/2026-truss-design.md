@@ -3,8 +3,8 @@ layout: project
 title: Truss Design
 description: Project for ENGRD 2020 Statics
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/radio-machine-cad.jpg
-imagealt: Line-art CAD drawing of a vintage tabletop radio, with four vacuum tubes and a tuning coil mounted above the dial and speaker grilles
+image: /assets/images/Statics.png
+imagealt: Final Truss Design 
 ---
 
 For our ENGRD2020 Statics & Mechanics of Solids class, I was asked to design a suitable truss configuration for a pedestrian bridge over a narrow gorge in Ithaca. The design requirements were as follows: 
@@ -58,9 +58,23 @@ I added this to the spreadsheet and calculated avg area required, and total mass
 
 ![design requirements]({{ "/assets/images/statics-opt2-unit.png" | relative_url }})
 
-Since deflection = sum(N\*n\*L/AE) but we assume A and E remain constant for all members, we can rearrange equation to get A=sum(N\*n\*L)/E*deflection. Total mass required is lower for the option 1, which requires 7874kg per truss, versus 8182kg per truss for option 2. Therefore, we go with option 1.
+Since deflection = sum(N\*n\*L/AE) but we assume A and E remain constant for all members, we can rearrange equation to get A=sum(N\*n\*L)/E*deflection. Total mass required is lower for the option 1, which requires 7.874kg per truss, versus 8.182kg per truss for option 2. Therefore, we go with option 1.
 
-I decided to go with steel rather than aluminum because using aluminum would give an average area of around 65,000 mm^2, while with steel, the design requires an average area of 22,782 mm^2, at a similar mass. To minimize bulkiness of the bridge, I went with steel.
+I decided to go with aluminum rather than steel because using aluminum would give an overall lower mass of truss, while the cross sectional areas of the members are already so small that using aluminum would not make the bridge significantly more bulky.
 
+I decided on an angle shape L51x51x3.2, which is listed in the textbook appendix and has area 312mm^2, or 0.000312m^2. To do a final verification of the design, I once again calculated the real loads on the truss, this time including self-weight of the members. To do this, I assumed 1/2 the weight of each member would act on either end. 
 
+![final verf fbds]({{"/assets/images/statics-final-verification.png" | relative_url}})
 
+I inputted into the spreadsheet
+![last sheets] ({{"/assets/images/statics-last-sheets.png" | relative_url}})
+
+The final max deflection comes out to be 5.395mm, and the truss's total mass is 38.178kg. We can also check that all members meet required FOS: 
+
+![fos] ({{"/assets/images/statics-fos.png" | relative_url}})
+The Fos>=2 column verified each member by checking if Yield Strength/Max stress >=2, returning 1 if true and 0 if false. 
+
+Final Design:
+
+![final] ({{"/assets/images/Statics.png" | relative_url}})
+The final bridge design has two trusses shown in image above.
