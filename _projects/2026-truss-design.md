@@ -3,9 +3,11 @@ layout: project
 title: Truss Design
 description: Project for ENGRD 2020 Statics
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/Statics.png
+image: /assets/images/Statics2.png
 imagealt: Final Truss Design 
 ---
+
+![design requirements]({{ "/assets/images/Statics.png" | relative_url }})
 
 For our ENGRD2020 Statics & Mechanics of Solids class, I was asked to design a suitable truss configuration for a pedestrian bridge over a narrow gorge in Ithaca. The design requirements were as follows: 
 ![design requirements]({{ "/assets/images/statics-design-requirement.png" | relative_url }})
@@ -67,14 +69,14 @@ I decided on an angle shape L51x51x3.2, which is listed in the textbook appendix
 ![final verf fbds]({{"/assets/images/statics-final-verification.png" | relative_url}})
 
 I inputted into the spreadsheet
-![last sheets] ({{"/assets/images/statics-last-sheets.png" | relative_url}})
+![last sheets]({{"/assets/images/statics-last-sheets.png" | relative_url}})
 
 The final max deflection comes out to be 5.395mm, and the truss's total mass is 38.178kg. We can also check that all members meet required FOS: 
 
-![fos] ({{"/assets/images/statics-fos.png" | relative_url}})
+![fos]({{"/assets/images/statics-fos.png" | relative_url}})
 The Fos>=2 column verified each member by checking if Yield Strength/Max stress >=2, returning 1 if true and 0 if false. 
 
 Final Design:
 
-![final] ({{"/assets/images/Statics.png" | relative_url}})
+![final]({{"/assets/images/Statics.png" | relative_url}})
 The final bridge design has two trusses shown in image above.
